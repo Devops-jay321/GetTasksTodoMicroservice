@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: todo-get-task-api
-        image: acrtodoappjay.azurecr.io/todo-get-tasks-api:v1
+        image: acrtodoappjay.azurecr.io/todo-get-tasks-api:v5
         ports:
         - containerPort: 8000
         env: 
