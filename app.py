@@ -6,7 +6,7 @@ from fastapi.middleware.cors import CORSMiddleware
 import os
 
 # Fetch the connection string from the environment variable
-connection_string = "Driver={ODBC Driver 18 for SQL Server};Server=tcp:jaydeep-sql-server.database.windows.net,1433;Database=jaydeep-sql-database;Uid=jaydeepc1985;Pwd=Oneday@123;Encrypt=yes;TrustServerCertificate=no;Connection Timeout=30;"
+connection_string = "Driver={ODBC Driver 18 for SQL Server};Server=tcp:jaydeep-sql-server.database.windows.net,1433;Database=jaydeep-sql-database;Uid=jaydeepc1985;Pwd=Oneday@321;Encrypt=yes;TrustServerCertificate=no;Connection Timeout=30;"
 
 # Check if the connection string is available
 if connection_string:
@@ -19,7 +19,7 @@ app = FastAPI()
 # Configure CORSMiddleware to allow all origins (disable CORS for development)
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # This allows all origins (use '*' for development only)
+    allow_origins=["http://ui.jaydeep.shop"],  # This allows all origins (use '*' for development only)
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
